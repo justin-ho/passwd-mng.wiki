@@ -8,18 +8,24 @@
 3. Enter an Identifier. This could be a website name, application name, etc.
 4. Enter the username for the account.
 5. Enter the password for the account.
-6. Credentials should now be added. Click any key to continue.
+6. Credentials should now be added. Press enter to continue.
 
 # Getting Credentials
 1. Login to authenticate to use the application.
 2. Click `2` at the prompt to get credentials.
 3. Enter an Identifier to use to find the set of credentials.
-4. Credentials should now show. Click any key to continue.
+4. Credentials should now show. Press enter to continue.
 
 # Updating Credentials
+1. Login to authenticate to use the application.
+2. Click '3' at the prompt to update credentials.
+3. Enter an Identifier name that will be updated.
+4. Enter the new username.
+5. Enter the new password.
+6. Credentials should be updated with the new information. Press enter to continue.
 
 # Removing Credentials
 1. Login to authenticate to use the application.
 2. Click `4` at the prompt to get credentials.
 3. Enter an Identifier to use to find the set of credentials to remove.
-4. Credentials should now be removed. Click any key to continue.
+4. Credentials should now be removed. Press enter to continue.
