@@ -18,7 +18,7 @@
 
 # Updating Credentials
 1. Login to authenticate to use the application.
-2. Click '3' at the prompt to update credentials.
+2. Click `3` at the prompt to update credentials.
 3. Enter an Identifier name that will be updated.
 4. Enter the new username.
 5. Enter the new password.
