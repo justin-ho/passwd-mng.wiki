@@ -1,6 +1,7 @@
 # Setting up passwd-mng
 1. Run passwd-mng by executing the command `python passwd-mng`.
 2. Enter a new password to use to authenticate when using the application.
+![setup](https://github.com/justin-ho/passwd-mng/blob/master/images/setup.png)
 
 # Adding Credentials
 1. Login to authenticate to use the application.
