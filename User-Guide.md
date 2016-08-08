@@ -25,6 +25,8 @@
 4. Enter the new username.
 5. Enter the new password.
 6. Credentials should be updated with the new information. Press enter to continue.
+![add](https://github.com/justin-ho/passwd-mng/blob/master/images/update.png)
+
 
 # Removing Credentials
 1. Login to authenticate to use the application.
